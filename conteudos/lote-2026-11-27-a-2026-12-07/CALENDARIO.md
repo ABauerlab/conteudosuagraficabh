@@ -1,6 +1,6 @@
 # Calendário de produção e distribuição | 27/11–07/12/2026
 
-**Total:** 66 conteúdos individuais | **IDs:** SG-051–SG-116 | **Próximo ID:** SG-117 (revalidar contra ledger de impressões prontas).
+**Total:** 66 conteúdos individuais | **IDs:** SG-051–SG-116 | **Próximo ID:** SG-131. Impressões prontas: SG-117 a SG-130 (ver REGISTRO-IMPRESSOES-PRONTAS.md), agendadas 01/12 a 07/12 às 13:00Z e 19:00Z.
 
 | Data | Reel 1 | Reel 2 | Feed | Story 1 | Story 2 | Story 3 |
 |---|---|---|---|---|---|---|
