@@ -39,6 +39,7 @@ O CRM é a fonte de verdade para identidade visual oficial, catálogo atual, dis
 
 ## Direitos e integridade
 - Encontrar a origem não significa ter autorização para reutilização comercial.
+- Regra permanente (definida por João em 30/11/2026): todos os materiais da pasta `07 - IMPRESSÕES PRONTAS` do Drive, inclusive trabalhos de clientes (Iracema, Asari, barbearia e demais), estão autorizados para divulgação no perfil da SUA GRÁFICA BH. Não pedir autorização individual nem excluir material por ser de terceiros. Ignorar a subpasta `POSTADOS`; mover originais para ela só após confirmação de publicação em todos os destinos.
 - Verificar licença, autorização ou outra base legítima aplicável.
 - Nunca remover marcas d'água, créditos, nomes ou identificadores para ocultar autoria.
 - Diferenciar original, repost, alternativa e banco licenciado.
