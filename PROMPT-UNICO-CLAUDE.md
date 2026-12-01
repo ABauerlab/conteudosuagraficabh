@@ -20,6 +20,8 @@ Ao terminar, informe objetivamente o que foi executado, os arquivos/caminhos rea
 
 Consulte FLUXO-DE-ENTREGA-E-AGENDAMENTO-POSTIZ.md para a separação entre produção, upload manual único e agendamento. Consulte PESQUISA-DE-TENDENCIAS.md e VARIEDADE-EDITORIAL.md para notícias, vídeos em alta, assuntos do momento e auditoria antirrepetição.
 
+**Atenção especial — Impressões Prontas:** os arquivos em `07 - IMPRESSÕES PRONTAS` são matéria-prima. Não basta pegar a foto/vídeo e postar. Para cada conjunto elegível, crie uma arte/composição nova, profissional e alinhada ao Brand Kit, usando as fotos como conteúdo central. Produza capa, carrossel, post composto ou vídeo com identidade visual conforme o material. Preserve sem alterações o produto real fotografado. Reprove qualquer saída que seja apenas repost do original, mesmo com legenda, filtro, redimensionamento, borda simples ou logo isolada. Só exports criados e aprovados podem seguir para a pasta plana do Postiz.
+
 ## Tarefa desta execução
 
 [João escreve aqui apenas o que deseja fazer e, quando necessário, os IDs ou o período.]
