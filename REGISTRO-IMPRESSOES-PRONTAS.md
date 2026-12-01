@@ -29,6 +29,29 @@ A subpasta `POSTADOS` nunca deve ser incluída na varredura de novas mídias.
 - Cada conteúdo recebe um ID SG global, sequencial e não reutilizável, com briefing individual em `FEED/SG-XXX.md` ou `REELS/SG-XXX.md`, conforme o formato principal.
 - Consultar `CALENDARIO.md` e a árvore completa do repositório para descobrir o próximo ID livre. O valor “próximo ID” no calendário é atualizado após cada novo registro. Não presumir que um lote encerrado libera IDs.
 
+## Criação gráfica obrigatória — original é insumo, não publicação pronta
+
+Os arquivos encontrados em `07 - IMPRESSÕES PRONTAS` são matéria-prima para criação. O objetivo não é repostar as fotos que João colocou na pasta: é **criar artes novas com esses materiais**, apresentando os trabalhos de forma profissional e reconhecível como conteúdo da SUA GRÁFICA BH.
+
+Para cada conjunto elegível, Claude deve:
+- Criar uma direção de arte própria e uma composição visual nova, usando exclusivamente os arquivos oficiais do Brand Kit para a identidade da gráfica.
+- Integrar as fotos originais em layouts desenhados para a peça: capa editorial, carrossel com hierarquia e sequência, post estático composto, sequência de detalhes ou vídeo com abertura/grafismos/encerramento, conforme o valor do material.
+- Aplicar tipografia, grid, hierarquia, cores, fundos, recortes, elementos gráficos e acabamento coerentes com a identidade oficial. Não basta adicionar logo, filtro, moldura simples, redimensionar ou escrever uma legenda.
+- Preservar integralmente a fidelidade do trabalho fotografado. Não alterar a arte impressa, o produto, cores, textos, acabamento ou características reais. O design novo deve enquadrar e valorizar o material, nunca falsificá-lo.
+- Usar somente informações verificadas no CRM. Se não houver informação confirmada, manter a copy neutra e descritiva, sem inventar especificações, cliente, preço, prazo, quantidade ou benefício.
+- Exportar cada peça final em arquivo próprio, pronto para o canal. Os arquivos originais permanecem intactos e servem de fonte.
+
+### Gate de aprovação visual
+
+Um conteúdo de Impressões Prontas só pode avançar para `APROVADA` e para a pasta plana de entrega quando:
+1. Existe uma arte/composição nova, visualmente distinta do arquivo original.
+2. A identidade oficial foi aplicada com ativos do Brand Kit, sem recriar ou improvisar o logotipo.
+3. O produto/trabalho real continua fiel e legível.
+4. A composição, tipografia, contraste, cortes, proporção e legibilidade em celular foram revisados.
+5. O briefing e o manifesto apontam os originais usados e os exports finais correspondentes.
+
+**Reprovar obrigatoriamente** qualquer saída que apenas publique a foto/vídeo original, com ou sem legenda, filtro, redimensionamento, borda simples ou logo isolada. Registrar como `EM REVISÃO` até a criação ser corrigida; não enviar ao Postiz nem agendar.
+
 ## Procedimento de detecção e deduplicação
 
 Para cada arquivo encontrado:

@@ -230,6 +230,21 @@ A única fonte oficial de arquivos de identidade visual para qualquer criação 
 - Se o Brand Kit estiver inacessível, incompleto ou sem o ativo necessário, registrar PENDENTE DE IDENTIDADE VISUAL e continuar somente as peças que possam ser feitas sem improvisar o ativo ausente.
 - Referências de campanhas e pranchas orientam a composição, mas nunca substituem nem autorizam recriar a identidade oficial.
 
+### Regra obrigatória: criar peças gráficas a partir das Impressões Prontas (nunca apenas repostar)
+
+Os arquivos da pasta `07 - IMPRESSÕES PRONTAS` são **matéria-prima e referência do trabalho realizado**, não peças finais prontas para publicação. É obrigatório criar uma arte/publicação nova a partir de cada conjunto elegível. **É proibido simplesmente selecionar o arquivo original, anexá-lo ao Postiz e publicar como se isso cumprisse a produção.**
+
+Para cada trabalho/conjunto elegível:
+1. Inspecionar as imagens e vídeos originais, entender o produto/trabalho e selecionar o melhor enquadramento e narrativa.
+2. Criar uma composição visual original para a SUA GRÁFICA BH, usando os elementos oficiais do Brand Kit e a identidade CMYK. Aplicar direção de arte profissional: hierarquia, tipografia, grid, respiro, fundo, molduras/recortes, elementos gráficos e tratamento visual coerente com o trabalho.
+3. Transformar as fotos do trabalho em conteúdo editorial, por exemplo: capa de destaque + fotos tratadas e organizadas em carrossel; peça promocional/editorial com a foto integrada à composição; sequência de detalhes; ou Reel editado com abertura, grafismos e encerramento. Escolher conforme o material e a plataforma.
+4. Manter o produto real fiel à fotografia. Não redesenhar, alterar, inventar ou adulterar o produto, sua impressão, cores, texto, acabamento ou características. A criação deve acontecer na composição ao redor e na apresentação, não falsificando o trabalho produzido.
+5. Não colocar textos, nomes de clientes, especificações, materiais, acabamentos, aplicações, preços ou promessas sem confirmação. Se não houver contexto suficiente, usar copy visual/editorial neutra e verdadeira, ou deixar a informação pendente.
+6. Exportar a arte final em arquivos próprios, em qualidade e proporção adequadas ao canal. Os originais nunca são os exports finais, salvo uso excepcional de vídeo bruto quando a edição for tecnicamente inviável; mesmo nesse caso, criar uma abertura/identidade gráfica e justificar no briefing.
+7. Registrar no briefing SG quais originais foram usados, a ideia da arte, composição, textos aplicados, arquivos finais e evidência de QA. O QA deve confirmar que existe criação gráfica real e que o original não foi apenas repostado.
+
+**Critério de reprovação:** publicação que contenha somente a foto/arquivo original sem composição, tratamento editorial ou design novo está REPROVADA e não pode entrar na pasta plana de entrega nem ser agendada. Uma simples legenda, filtro, redimensionamento, borda automática ou inclusão de logo isolada não caracteriza criação de arte.
+
 ## Rotina recorrente: fotos de produtos prontos
 Em toda execução do prompt único de Claude, verificar a pasta do Google Drive:
 
