@@ -14,6 +14,16 @@ Claude pesquisa, planeja, cria, edita, revisa e organiza todos os conteúdos. Cl
 
 João não precisa escrever legendas, escolher horários peça a peça, associar assets às pautas ou operar a fila de agendamento.
 
+## Regra específica para Impressões Prontas: produzir arte nova antes da entrega
+
+Os itens da pasta `07 - IMPRESSÕES PRONTAS` são insumos de criação, não arquivos finais para repostagem. Claude deve criar uma peça gráfica nova com cada conjunto elegível antes de incluí-lo na pasta plana do lote. Não é permitido simplesmente fazer upload da foto/vídeo original e publicar.
+
+A criação deve incluir direção de arte e composição próprias, com identidade oficial aplicada por meio do Brand Kit: hierarquia, tipografia, grid, fundos, cores, recortes e elementos gráficos adequados ao material. Pode resultar em capa + carrossel, post estático composto, sequência de detalhes ou vídeo editado com identidade visual, conforme o melhor formato.
+
+Preservar a fidelidade do produto/trabalho fotografado: não modificar impressão, arte, texto, cores ou características reais. A transformação é na apresentação e na composição ao redor. Não inventar especificações ou alegações comerciais; confirmar no CRM ou manter copy neutra.
+
+**Gate antes de exportar:** rejeitar foto original sem criação visual real. Logo isolada, filtro, redimensionamento, borda simples ou legenda não contam como arte. Somente exports novos, revisados e aprovados entram na pasta plana e no manifesto. Registrar o vínculo entre ID SG, arquivos originais e artes finais.
+
 ## Pasta única de entrega
 Criar uma pasta por lote em:
  
